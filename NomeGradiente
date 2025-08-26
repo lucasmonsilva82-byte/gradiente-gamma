@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrowthSource</title>
+<style>
+    html, body {
+        margin: 0;
+        height: 100%;
+        width: 100%;
+        font-family: Arial, sans-serif;
+    }
+    body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background: linear-gradient(135deg, #7b2ff7, #f107a3);
+        color: #fff;
+    }
+    h1 {
+        font-size: 3rem;
+        font-weight: bold;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+</style>
+</head>
+<body>
+    <h1>Por Que Escolher a GrowthSource</h1>
+</body>
+</html>
